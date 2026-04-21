@@ -1,0 +1,105 @@
+:root {
+  --meal-ink: #1f1f1f;
+  --meal-muted: #6b6b6b;
+  --meal-line: #e6e6e6;
+  --meal-soft: #f9f9f9;
+  --meal-accent: #c46a6a;
+}
+
+.meal-plan-page {
+  min-height: calc(100vh - 120px);
+  display: grid;
+  place-items: center;
+  padding: 48px 16px 72px;
+  background: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  color: var(--meal-ink);
+}
+
+.meal-plan-card {
+  width: min(720px, 92vw);
+  text-align: center;
+  display: grid;
+  gap: 18px;
+  justify-items: center;
+}
+
+.meal-plan-icon {
+  width: 64px;
+  height: 64px;
+}
+
+.meal-plan-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.meal-plan-icon rect {
+  fill: #f2f2f2;
+  stroke: #d7d7d7;
+  stroke-width: 1.5px;
+}
+
+.meal-plan-icon rect.top {
+  fill: var(--meal-accent);
+  stroke: var(--meal-accent);
+}
+
+.meal-plan-icon text {
+  font-size: 14px;
+  fill: #4a4a4a;
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+}
+
+.meal-plan-card h1 {
+  font-size: 32px;
+  margin: 0;
+}
+
+.meal-plan-card p {
+  margin: 0;
+  max-width: 520px;
+  color: var(--meal-muted);
+  line-height: 1.6;
+}
+
+.meal-plan-row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  margin-top: 12px;
+}
+
+.meal-plan-item {
+  padding: 14px 10px;
+  border-left: 1px solid var(--meal-line);
+  border-right: 1px solid var(--meal-line);
+  font-weight: 500;
+  color: #3a3a3a;
+}
+
+.meal-plan-item:first-child {
+  border-left: none;
+}
+
+.meal-plan-item:last-child {
+  border-right: none;
+}
+
+@media (max-width: 640px) {
+  .meal-plan-row {
+    grid-template-columns: 1fr;
+  }
+
+  .meal-plan-item {
+    border-left: none;
+    border-right: none;
+    border-top: 1px solid var(--meal-line);
+  }
+
+  .meal-plan-item:first-child {
+    border-top: none;
+  }
+}

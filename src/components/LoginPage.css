@@ -1,0 +1,162 @@
+.login-page {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  background: #f7f9fc;
+}
+
+.login-card {
+  width: min(640px, 100%);
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 20px 40px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.06);
+}
+
+.login-avatar {
+  width: 102px;
+  height: 102px;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.login-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.login-title {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  color: #139bdd;
+  letter-spacing: 0.2px;
+}
+
+.login-subtitle {
+  display: flex;
+  gap: 6px;
+  font-size: 10px;
+  color: #242424;
+}
+
+.login-subtitle a {
+  color: #139bdd;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-input {
+  width: 100%;
+  height: 54px;
+  border-radius: 999px;
+  border: 1px solid #dee8f0;
+  background: #f4f9fc;
+  padding: 0 20px;
+  font-size: 16px;
+  color: #242424;
+  outline: none;
+}
+
+.login-input::placeholder {
+  color: #242424;
+}
+
+.login-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+}
+
+.login-remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #242424;
+}
+
+.login-remember input {
+  width: 18px;
+  height: 18px;
+  border-radius: 3px;
+}
+
+.login-forgot {
+  color: #139bdd;
+  text-decoration: none;
+}
+
+.login-submit {
+  width: 100%;
+  height: 54px;
+  border-radius: 999px;
+  border: none;
+  background: #139bdd;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.login-divider {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #7a7a7a;
+  font-size: 10px;
+}
+
+.login-divider::before,
+.login-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #e6e6e6;
+}
+
+.login-socials {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.social-button {
+  height: 54px;
+  border-radius: 16px;
+  border: 1px solid #e6e6e6;
+  background: #ffffff;
+  font-weight: 700;
+  font-size: 14px;
+  color: #242424;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.social-button img {
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 640px) {
+  .login-card {
+    padding: 20px 20px 28px;
+  }
+
+  .login-socials {
+    grid-template-columns: 1fr;
+  }
+}
